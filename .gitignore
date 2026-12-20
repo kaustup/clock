@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+build/
+*.egg-info/
+timetable_v3_backup.py
+timesuite3_backup.json
+.DS_Store
